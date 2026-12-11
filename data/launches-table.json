@@ -7450,5 +7450,17 @@
     "outcome": "Success",
     "mission": "OneWeb L21",
     "tag": "2026-278"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "23:27",
+    "vehicle": "Long March 4B",
+    "provider": "CASC",
+    "country": "China",
+    "site": "Jiuquan",
+    "orbit": "LEO",
+    "outcome": "Success",
+    "mission": "YG56",
+    "tag": "2026-279"
   }
 ]
