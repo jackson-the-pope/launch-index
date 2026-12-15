@@ -1,36 +1,36 @@
 {
   "coverage_start": "2025-01-04",
-  "coverage_end": "2026-12-11",
-  "n": 625,
+  "coverage_end": "2026-12-14",
+  "n": 628,
   "by_year": {
     "2025": 330,
-    "2026": 295
+    "2026": 298
   },
   "n_2025": 330,
-  "n_2026": 295,
+  "n_2026": 298,
   "outcomes": {
-    "Success": 602,
+    "Success": 605,
     "Failure": 19,
     "Partial failure": 2,
     "Partial success": 1,
     "Success (near-orbital)": 1
   },
-  "full_success": 603,
+  "full_success": 606,
   "partial": 3,
   "failures": 19,
   "full_success_rate": 96.5,
   "providers": [
     [
       "SpaceX",
-      306
+      307
     ],
     [
       "CASC",
-      139
+      140
     ],
     [
       "Rocket Lab",
-      38
+      39
     ],
     [
       "Roscosmos",
@@ -164,18 +164,18 @@
   "countries": [
     [
       "United States",
-      330
+      331
     ],
     [
       "China",
-      184
-    ],
-    [
-      "Russia",
-      36
+      185
     ],
     [
       "New Zealand",
+      37
+    ],
+    [
+      "Russia",
       36
     ],
     [
@@ -218,7 +218,7 @@
   "orbits": [
     [
       "LEO",
-      387
+      390
     ],
     [
       "SSO",
@@ -244,11 +244,11 @@
   "vehicles": [
     [
       "Falcon 9",
-      294
+      295
     ],
     [
       "Electron",
-      37
+      38
     ],
     [
       "Long March 6A",
@@ -283,15 +283,15 @@
       10
     ],
     [
+      "Long March 12",
+      10
+    ],
+    [
       "Atlas V 551",
       9
     ],
     [
       "Long March 4B",
-      9
-    ],
-    [
-      "Long March 12",
       9
     ],
     [
@@ -363,9 +363,9 @@
       3
     ]
   ],
-  "spacex": 306,
-  "casc": 139,
-  "rocket_lab": 38,
+  "spacex": 307,
+  "casc": 140,
+  "rocket_lab": 39,
   "monthly": [
     {
       "month": "2025-01",
@@ -599,11 +599,11 @@
     },
     {
       "month": "2026-12",
-      "total": 10,
-      "spacex": 4,
-      "china": 4,
-      "other": 2,
-      "success": 10,
+      "total": 13,
+      "spacex": 5,
+      "china": 5,
+      "other": 3,
+      "success": 13,
       "failure": 0,
       "partial": 0
     }
@@ -621,19 +621,19 @@
     "mission": "Thuraya 4-NGS"
   },
   "last": {
-    "date_utc": "2026-12-11",
-    "time_utc": "14:00",
-    "vehicle": "Falcon 9",
-    "provider": "SpaceX",
-    "country": "United States",
-    "launch_site": "Vandenberg",
+    "date_utc": "2026-12-14",
+    "time_utc": "12:34",
+    "vehicle": "Electron",
+    "provider": "Rocket Lab",
+    "country": "New Zealand",
+    "launch_site": "Mahia",
     "orbit_class": "LEO",
     "outcome": "Success",
-    "launch_tag": "2026-282",
-    "mission": "TOPAZ 6?"
+    "launch_tag": "2026-285",
+    "mission": "BlackSky Gen3-6"
   },
-  "gcat_updated": "2026-12-14 00:11:16 UTC",
-  "gcat_updated_pretty": "14 December 2026, 00:11:16 UTC",
-  "as_of": "2026-12-14",
-  "generated_at_pacific": "14 December 2026, 7:28 a.m. Pacific"
+  "gcat_updated": "2026-12-14 20:52:14 UTC",
+  "gcat_updated_pretty": "14 December 2026, 20:52:14 UTC",
+  "as_of": "2026-12-15",
+  "generated_at_pacific": "15 December 2026, 7:12 a.m. Pacific"
 }
