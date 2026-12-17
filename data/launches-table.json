@@ -7534,5 +7534,29 @@
     "outcome": "Success",
     "mission": "BlackSky Gen3-6",
     "tag": "2026-285"
+  },
+  {
+    "date": "2026-12-16",
+    "time": "03:21",
+    "vehicle": "Lijian-1",
+    "provider": "CAS Space",
+    "country": "China",
+    "site": "Yellow Sea",
+    "orbit": "LEO",
+    "outcome": "Success",
+    "mission": "ZYD-03/Taijing-6",
+    "tag": "2026-286"
+  },
+  {
+    "date": "2026-12-17",
+    "time": "04:16:56",
+    "vehicle": "Falcon 9",
+    "provider": "SpaceX",
+    "country": "United States",
+    "site": "Vandenberg",
+    "orbit": "LEO",
+    "outcome": "Success",
+    "mission": "SBST R-8",
+    "tag": "2026-287"
   }
 ]

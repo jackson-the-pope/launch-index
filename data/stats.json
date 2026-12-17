@@ -1,28 +1,28 @@
 {
   "coverage_start": "2025-01-04",
-  "coverage_end": "2026-12-14",
-  "n": 628,
+  "coverage_end": "2026-12-17",
+  "n": 630,
   "by_year": {
     "2025": 330,
-    "2026": 298
+    "2026": 300
   },
   "n_2025": 330,
-  "n_2026": 298,
+  "n_2026": 300,
   "outcomes": {
-    "Success": 605,
+    "Success": 607,
     "Failure": 19,
     "Partial failure": 2,
     "Partial success": 1,
     "Success (near-orbital)": 1
   },
-  "full_success": 606,
+  "full_success": 608,
   "partial": 3,
   "failures": 19,
   "full_success_rate": 96.5,
   "providers": [
     [
       "SpaceX",
-      307
+      308
     ],
     [
       "CASC",
@@ -38,7 +38,7 @@
     ],
     [
       "CAS Space",
-      13
+      14
     ],
     [
       "Arianespace",
@@ -164,11 +164,11 @@
   "countries": [
     [
       "United States",
-      331
+      332
     ],
     [
       "China",
-      185
+      186
     ],
     [
       "New Zealand",
@@ -218,7 +218,7 @@
   "orbits": [
     [
       "LEO",
-      390
+      392
     ],
     [
       "SSO",
@@ -244,7 +244,7 @@
   "vehicles": [
     [
       "Falcon 9",
-      295
+      296
     ],
     [
       "Electron",
@@ -272,7 +272,7 @@
     ],
     [
       "Lijian-1",
-      11
+      12
     ],
     [
       "Soyuz-2-1A",
@@ -363,7 +363,7 @@
       3
     ]
   ],
-  "spacex": 307,
+  "spacex": 308,
   "casc": 140,
   "rocket_lab": 39,
   "monthly": [
@@ -599,11 +599,11 @@
     },
     {
       "month": "2026-12",
-      "total": 13,
-      "spacex": 5,
-      "china": 5,
+      "total": 15,
+      "spacex": 6,
+      "china": 6,
       "other": 3,
-      "success": 13,
+      "success": 15,
       "failure": 0,
       "partial": 0
     }
@@ -621,19 +621,19 @@
     "mission": "Thuraya 4-NGS"
   },
   "last": {
-    "date_utc": "2026-12-14",
-    "time_utc": "12:34",
-    "vehicle": "Electron",
-    "provider": "Rocket Lab",
-    "country": "New Zealand",
-    "launch_site": "Mahia",
+    "date_utc": "2026-12-17",
+    "time_utc": "04:16:56",
+    "vehicle": "Falcon 9",
+    "provider": "SpaceX",
+    "country": "United States",
+    "launch_site": "Vandenberg",
     "orbit_class": "LEO",
     "outcome": "Success",
-    "launch_tag": "2026-285",
-    "mission": "BlackSky Gen3-6"
+    "launch_tag": "2026-287",
+    "mission": "SBST R-8"
   },
-  "gcat_updated": "2026-12-15 22:45:58 UTC",
-  "gcat_updated_pretty": "15 December 2026, 22:45:58 UTC",
-  "as_of": "2026-12-16",
-  "generated_at_pacific": "16 December 2026, 6:20 a.m. Pacific"
+  "gcat_updated": "2026-12-17 10:20:25 UTC",
+  "gcat_updated_pretty": "17 December 2026, 10:20:25 UTC",
+  "as_of": "2026-12-17",
+  "generated_at_pacific": "17 December 2026, 6:19 a.m. Pacific"
 }
