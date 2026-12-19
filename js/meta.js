@@ -4,9 +4,9 @@ window.LEO_META = {
   "author": "Jackson Pope",
   "version": "1",
   "site_url": "https://jackson-the-pope.github.io/launch-index/",
-  "generated_at_utc": "2026-12-18T14:17:58Z",
-  "generated_at_pacific": "18 December 2026, 6:17 a.m. Pacific",
-  "generated_date_pretty": "18 December 2026",
+  "generated_at_utc": "2026-12-19T14:00:07Z",
+  "generated_at_pacific": "19 December 2026, 6:00 a.m. Pacific",
+  "generated_date_pretty": "19 December 2026",
   "gcat_updated": "2026-12-17 22:48:05 UTC",
   "gcat_updated_pretty": "17 December 2026, 22:48:05 UTC",
   "coverage_start": "2025-01-04",
@@ -14,9 +14,9 @@ window.LEO_META = {
   "coverage_start_pretty": "4 January 2025",
   "coverage_end_pretty": "17 December 2026",
   "window_start": "2025-01-01",
-  "window_end": "2026-12-18",
+  "window_end": "2026-12-19",
   "n": 630,
   "dataset_license": "CC BY 4.0",
   "code_license": "MIT",
-  "citation": "Pope, Jackson. “LEO Launch Cost & Cadence Index.” Version 1. 18 December 2026. Launch log compiled from Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), data update 17 December 2026, 22:48:05 UTC. https://jackson-the-pope.github.io/launch-index/"
+  "citation": "Pope, Jackson. “LEO Launch Cost & Cadence Index.” Version 1. 19 December 2026. Launch log compiled from Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), data update 17 December 2026, 22:48:05 UTC. https://jackson-the-pope.github.io/launch-index/"
 };
