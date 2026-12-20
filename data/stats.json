@@ -1,32 +1,32 @@
 {
   "coverage_start": "2025-01-04",
-  "coverage_end": "2026-12-17",
-  "n": 630,
+  "coverage_end": "2026-12-19",
+  "n": 632,
   "by_year": {
     "2025": 330,
-    "2026": 300
+    "2026": 302
   },
   "n_2025": 330,
-  "n_2026": 300,
+  "n_2026": 302,
   "outcomes": {
-    "Success": 607,
+    "Success": 609,
     "Failure": 19,
     "Partial failure": 2,
     "Partial success": 1,
     "Success (near-orbital)": 1
   },
-  "full_success": 608,
+  "full_success": 610,
   "partial": 3,
   "failures": 19,
   "full_success_rate": 96.5,
   "providers": [
     [
       "SpaceX",
-      308
+      309
     ],
     [
       "CASC",
-      140
+      141
     ],
     [
       "Rocket Lab",
@@ -164,11 +164,11 @@
   "countries": [
     [
       "United States",
-      332
+      333
     ],
     [
       "China",
-      186
+      187
     ],
     [
       "New Zealand",
@@ -218,7 +218,7 @@
   "orbits": [
     [
       "LEO",
-      392
+      394
     ],
     [
       "SSO",
@@ -244,7 +244,7 @@
   "vehicles": [
     [
       "Falcon 9",
-      296
+      297
     ],
     [
       "Electron",
@@ -252,7 +252,7 @@
     ],
     [
       "Long March 6A",
-      20
+      21
     ],
     [
       "Soyuz-2-1B",
@@ -363,8 +363,8 @@
       3
     ]
   ],
-  "spacex": 308,
-  "casc": 140,
+  "spacex": 309,
+  "casc": 141,
   "rocket_lab": 39,
   "monthly": [
     {
@@ -599,11 +599,11 @@
     },
     {
       "month": "2026-12",
-      "total": 15,
-      "spacex": 6,
-      "china": 6,
+      "total": 17,
+      "spacex": 7,
+      "china": 7,
       "other": 3,
-      "success": 15,
+      "success": 17,
       "failure": 0,
       "partial": 0
     }
@@ -621,19 +621,19 @@
     "mission": "Thuraya 4-NGS"
   },
   "last": {
-    "date_utc": "2026-12-17",
-    "time_utc": "06:19:16",
+    "date_utc": "2026-12-19",
+    "time_utc": "11:18",
     "vehicle": "Falcon 9",
     "provider": "SpaceX",
     "country": "United States",
-    "launch_site": "Vandenberg",
+    "launch_site": "Cape Canaveral",
     "orbit_class": "LEO",
     "outcome": "Success",
-    "launch_tag": "2026-287",
-    "mission": "SBST R-8"
+    "launch_tag": "2026-289",
+    "mission": "Amazon Leo LF04"
   },
-  "gcat_updated": "2026-12-17 22:48:05 UTC",
-  "gcat_updated_pretty": "17 December 2026, 22:48:05 UTC",
-  "as_of": "2026-12-19",
-  "generated_at_pacific": "19 December 2026, 6:00 a.m. Pacific"
+  "gcat_updated": "2026-12-19 16:15:23 UTC",
+  "gcat_updated_pretty": "19 December 2026, 16:15:23 UTC",
+  "as_of": "2026-12-20",
+  "generated_at_pacific": "20 December 2026, 6:23 a.m. Pacific"
 }

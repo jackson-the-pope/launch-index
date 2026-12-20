@@ -7558,5 +7558,29 @@
     "outcome": "Success",
     "mission": "SBST R-8",
     "tag": "2026-287"
+  },
+  {
+    "date": "2026-12-18",
+    "time": "17:12",
+    "vehicle": "Long March 6A",
+    "provider": "CASC",
+    "country": "China",
+    "site": "Taiyuan",
+    "orbit": "LEO",
+    "outcome": "Success",
+    "mission": "Yaogan 50-05",
+    "tag": "2026-288"
+  },
+  {
+    "date": "2026-12-19",
+    "time": "11:18",
+    "vehicle": "Falcon 9",
+    "provider": "SpaceX",
+    "country": "United States",
+    "site": "Cape Canaveral",
+    "orbit": "LEO",
+    "outcome": "Success",
+    "mission": "Amazon Leo LF04",
+    "tag": "2026-289"
   }
 ]
