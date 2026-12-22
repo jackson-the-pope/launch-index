@@ -1,32 +1,32 @@
 {
   "coverage_start": "2025-01-04",
-  "coverage_end": "2026-12-19",
-  "n": 632,
+  "coverage_end": "2026-12-21",
+  "n": 634,
   "by_year": {
     "2025": 330,
-    "2026": 302
+    "2026": 304
   },
   "n_2025": 330,
-  "n_2026": 302,
+  "n_2026": 304,
   "outcomes": {
-    "Success": 609,
+    "Success": 611,
     "Failure": 19,
     "Partial failure": 2,
     "Partial success": 1,
     "Success (near-orbital)": 1
   },
-  "full_success": 610,
+  "full_success": 612,
   "partial": 3,
   "failures": 19,
   "full_success_rate": 96.5,
   "providers": [
     [
       "SpaceX",
-      309
+      310
     ],
     [
       "CASC",
-      141
+      142
     ],
     [
       "Rocket Lab",
@@ -164,11 +164,11 @@
   "countries": [
     [
       "United States",
-      333
+      334
     ],
     [
       "China",
-      187
+      188
     ],
     [
       "New Zealand",
@@ -218,7 +218,7 @@
   "orbits": [
     [
       "LEO",
-      394
+      396
     ],
     [
       "SSO",
@@ -268,7 +268,7 @@
     ],
     [
       "Long March 8A",
-      13
+      14
     ],
     [
       "Lijian-1",
@@ -335,6 +335,10 @@
       5
     ],
     [
+      "Starship V3",
+      5
+    ],
+    [
       "New Glenn 7x2",
       4
     ],
@@ -355,16 +359,12 @@
       4
     ],
     [
-      "Starship V3",
-      4
-    ],
-    [
       "H3-22S",
       3
     ]
   ],
-  "spacex": 309,
-  "casc": 141,
+  "spacex": 310,
+  "casc": 142,
   "rocket_lab": 39,
   "monthly": [
     {
@@ -599,11 +599,11 @@
     },
     {
       "month": "2026-12",
-      "total": 17,
-      "spacex": 7,
-      "china": 7,
+      "total": 19,
+      "spacex": 8,
+      "china": 8,
       "other": 3,
-      "success": 17,
+      "success": 19,
       "failure": 0,
       "partial": 0
     }
@@ -621,19 +621,19 @@
     "mission": "Thuraya 4-NGS"
   },
   "last": {
-    "date_utc": "2026-12-19",
-    "time_utc": "11:18",
-    "vehicle": "Falcon 9",
+    "date_utc": "2026-12-21",
+    "time_utc": "21:13:57",
+    "vehicle": "Starship V3",
     "provider": "SpaceX",
     "country": "United States",
-    "launch_site": "Cape Canaveral",
+    "launch_site": "Starbase, Texas",
     "orbit_class": "LEO",
     "outcome": "Success",
-    "launch_tag": "2026-289",
-    "mission": "Amazon Leo LF04"
+    "launch_tag": "2026-291",
+    "mission": "Ship 43"
   },
-  "gcat_updated": "2026-12-20 22:13:13 UTC",
-  "gcat_updated_pretty": "20 December 2026, 22:13:13 UTC",
-  "as_of": "2026-12-21",
-  "generated_at_pacific": "21 December 2026, 6:22 a.m. Pacific"
+  "gcat_updated": "2026-12-22 00:09:52 UTC",
+  "gcat_updated_pretty": "22 December 2026, 00:09:52 UTC",
+  "as_of": "2026-12-22",
+  "generated_at_pacific": "22 December 2026, 6:21 a.m. Pacific"
 }

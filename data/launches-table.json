@@ -7582,5 +7582,29 @@
     "outcome": "Success",
     "mission": "Amazon Leo LF04",
     "tag": "2026-289"
+  },
+  {
+    "date": "2026-12-21",
+    "time": "00:40",
+    "vehicle": "Long March 8A",
+    "provider": "CASC",
+    "country": "China",
+    "site": "Hainan Commercial",
+    "orbit": "LEO",
+    "outcome": "Success",
+    "mission": "WHDW 32",
+    "tag": "2026-290"
+  },
+  {
+    "date": "2026-12-21",
+    "time": "21:13:57",
+    "vehicle": "Starship V3",
+    "provider": "SpaceX",
+    "country": "United States",
+    "site": "Starbase, Texas",
+    "orbit": "LEO",
+    "outcome": "Success",
+    "mission": "Ship 43",
+    "tag": "2026-291"
   }
 ]
