@@ -1,21 +1,21 @@
 {
   "coverage_start": "2025-01-04",
-  "coverage_end": "2026-12-21",
-  "n": 634,
+  "coverage_end": "2026-12-23",
+  "n": 636,
   "by_year": {
     "2025": 330,
-    "2026": 304
+    "2026": 306
   },
   "n_2025": 330,
-  "n_2026": 304,
+  "n_2026": 306,
   "outcomes": {
-    "Success": 611,
+    "Success": 613,
     "Failure": 19,
     "Partial failure": 2,
     "Partial success": 1,
     "Success (near-orbital)": 1
   },
-  "full_success": 612,
+  "full_success": 614,
   "partial": 3,
   "failures": 19,
   "full_success_rate": 96.5,
@@ -30,7 +30,7 @@
     ],
     [
       "Rocket Lab",
-      39
+      40
     ],
     [
       "Roscosmos",
@@ -54,7 +54,7 @@
     ],
     [
       "ExPace",
-      8
+      9
     ],
     [
       "LandSpace",
@@ -168,11 +168,11 @@
     ],
     [
       "China",
-      188
+      189
     ],
     [
       "New Zealand",
-      37
+      38
     ],
     [
       "Russia",
@@ -218,7 +218,7 @@
   "orbits": [
     [
       "LEO",
-      396
+      398
     ],
     [
       "SSO",
@@ -248,7 +248,7 @@
     ],
     [
       "Electron",
-      38
+      39
     ],
     [
       "Long March 6A",
@@ -347,6 +347,10 @@
       4
     ],
     [
+      "Kuaizhou-1A",
+      4
+    ],
+    [
       "Long March 8",
       4
     ],
@@ -357,15 +361,11 @@
     [
       "Ariane 64",
       4
-    ],
-    [
-      "H3-22S",
-      3
     ]
   ],
   "spacex": 310,
   "casc": 142,
-  "rocket_lab": 39,
+  "rocket_lab": 40,
   "monthly": [
     {
       "month": "2025-01",
@@ -599,11 +599,11 @@
     },
     {
       "month": "2026-12",
-      "total": 19,
+      "total": 21,
       "spacex": 8,
-      "china": 8,
-      "other": 3,
-      "success": 19,
+      "china": 9,
+      "other": 4,
+      "success": 21,
       "failure": 0,
       "partial": 0
     }
@@ -621,19 +621,19 @@
     "mission": "Thuraya 4-NGS"
   },
   "last": {
-    "date_utc": "2026-12-21",
-    "time_utc": "21:13:57",
-    "vehicle": "Starship V3",
-    "provider": "SpaceX",
-    "country": "United States",
-    "launch_site": "Starbase, Texas",
+    "date_utc": "2026-12-23",
+    "time_utc": "05:16",
+    "vehicle": "Electron",
+    "provider": "Rocket Lab",
+    "country": "New Zealand",
+    "launch_site": "Mahia",
     "orbit_class": "LEO",
     "outcome": "Success",
-    "launch_tag": "2026-291",
-    "mission": "Ship 43"
+    "launch_tag": "2026-293",
+    "mission": "LOXSAT"
   },
-  "gcat_updated": "2026-12-22 00:09:52 UTC",
-  "gcat_updated_pretty": "22 December 2026, 00:09:52 UTC",
-  "as_of": "2026-12-23",
-  "generated_at_pacific": "23 December 2026, 6:22 a.m. Pacific"
+  "gcat_updated": "2026-12-24 11:14:47 UTC",
+  "gcat_updated_pretty": "24 December 2026, 11:14:47 UTC",
+  "as_of": "2026-12-24",
+  "generated_at_pacific": "24 December 2026, 6:19 a.m. Pacific"
 }
