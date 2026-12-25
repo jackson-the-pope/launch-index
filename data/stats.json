@@ -1,21 +1,21 @@
 {
   "coverage_start": "2025-01-04",
   "coverage_end": "2026-12-23",
-  "n": 636,
+  "n": 637,
   "by_year": {
-    "2025": 330,
+    "2025": 331,
     "2026": 306
   },
-  "n_2025": 330,
+  "n_2025": 331,
   "n_2026": 306,
   "outcomes": {
-    "Success": 613,
+    "Success": 614,
     "Failure": 19,
     "Partial failure": 2,
     "Partial success": 1,
     "Success (near-orbital)": 1
   },
-  "full_success": 614,
+  "full_success": 615,
   "partial": 3,
   "failures": 19,
   "full_success_rate": 96.5,
@@ -26,7 +26,7 @@
     ],
     [
       "CASC",
-      142
+      143
     ],
     [
       "Rocket Lab",
@@ -168,7 +168,7 @@
     ],
     [
       "China",
-      189
+      190
     ],
     [
       "New Zealand",
@@ -218,7 +218,7 @@
   "orbits": [
     [
       "LEO",
-      398
+      399
     ],
     [
       "SSO",
@@ -304,7 +304,7 @@
     ],
     [
       "Long March 2C",
-      6
+      7
     ],
     [
       "Long March 2F",
@@ -364,7 +364,7 @@
     ]
   ],
   "spacex": 310,
-  "casc": 142,
+  "casc": 143,
   "rocket_lab": 40,
   "monthly": [
     {
@@ -479,11 +479,11 @@
     },
     {
       "month": "2025-12",
-      "total": 40,
+      "total": 41,
       "spacex": 13,
-      "china": 16,
+      "china": 17,
       "other": 11,
-      "success": 37,
+      "success": 38,
       "failure": 1,
       "partial": 2
     },
@@ -632,8 +632,8 @@
     "launch_tag": "2026-293",
     "mission": "LOXSAT"
   },
-  "gcat_updated": "2026-12-24 11:14:47 UTC",
-  "gcat_updated_pretty": "24 December 2026, 11:14:47 UTC",
-  "as_of": "2026-12-24",
-  "generated_at_pacific": "24 December 2026, 6:19 a.m. Pacific"
+  "gcat_updated": "2026-12-24 23:54:08 UTC",
+  "gcat_updated_pretty": "24 December 2026, 23:54:08 UTC",
+  "as_of": "2026-12-25",
+  "generated_at_pacific": "25 December 2026, 6:15 a.m. Pacific"
 }

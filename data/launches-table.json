@@ -3888,6 +3888,18 @@
     "tag": "2025-309"
   },
   {
+    "date": "2025-12-24",
+    "time": "14:27",
+    "vehicle": "Long March 2C",
+    "provider": "CASC",
+    "country": "China",
+    "site": "Xichang",
+    "orbit": "LEO",
+    "outcome": "Success",
+    "mission": "YG51",
+    "tag": "2026-294"
+  },
+  {
     "date": "2025-12-25",
     "time": "14:11",
     "vehicle": "Soyuz-2-1A",
