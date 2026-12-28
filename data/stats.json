@@ -1,21 +1,21 @@
 {
   "coverage_start": "2025-01-04",
-  "coverage_end": "2026-12-26",
-  "n": 640,
+  "coverage_end": "2026-12-27",
+  "n": 642,
   "by_year": {
     "2025": 330,
-    "2026": 310
+    "2026": 312
   },
   "n_2025": 330,
-  "n_2026": 310,
+  "n_2026": 312,
   "outcomes": {
-    "Success": 617,
+    "Success": 619,
     "Failure": 19,
     "Partial failure": 2,
     "Partial success": 1,
     "Success (near-orbital)": 1
   },
-  "full_success": 618,
+  "full_success": 620,
   "partial": 3,
   "failures": 19,
   "full_success_rate": 96.6,
@@ -26,11 +26,11 @@
     ],
     [
       "CASC",
-      144
+      145
     ],
     [
       "Rocket Lab",
-      40
+      41
     ],
     [
       "Roscosmos",
@@ -168,11 +168,11 @@
     ],
     [
       "China",
-      191
+      192
     ],
     [
       "New Zealand",
-      38
+      39
     ],
     [
       "Russia",
@@ -218,7 +218,7 @@
   "orbits": [
     [
       "LEO",
-      401
+      403
     ],
     [
       "SSO",
@@ -248,7 +248,7 @@
     ],
     [
       "Electron",
-      39
+      40
     ],
     [
       "Long March 6A",
@@ -291,12 +291,12 @@
       10
     ],
     [
-      "Atlas V 551",
+      "Jielong-3",
       9
     ],
     [
-      "Jielong-3",
-      8
+      "Atlas V 551",
+      9
     ],
     [
       "Gushenxing 1",
@@ -364,8 +364,8 @@
     ]
   ],
   "spacex": 311,
-  "casc": 144,
-  "rocket_lab": 40,
+  "casc": 145,
+  "rocket_lab": 41,
   "monthly": [
     {
       "month": "2025-01",
@@ -599,11 +599,11 @@
     },
     {
       "month": "2026-12",
-      "total": 25,
+      "total": 27,
       "spacex": 9,
-      "china": 11,
-      "other": 5,
-      "success": 25,
+      "china": 12,
+      "other": 6,
+      "success": 27,
       "failure": 0,
       "partial": 0
     }
@@ -621,19 +621,19 @@
     "mission": "Thuraya 4-NGS"
   },
   "last": {
-    "date_utc": "2026-12-26",
-    "time_utc": "22:28:02",
-    "vehicle": "Falcon 9",
-    "provider": "SpaceX",
-    "country": "United States",
-    "launch_site": "Vandenberg",
+    "date_utc": "2026-12-27",
+    "time_utc": "13:56:35",
+    "vehicle": "Electron",
+    "provider": "Rocket Lab",
+    "country": "New Zealand",
+    "launch_site": "Mahia",
     "orbit_class": "LEO",
     "outcome": "Success",
-    "launch_tag": "2026-297",
-    "mission": "Starlink Group 15-21"
+    "launch_tag": "2026-299",
+    "mission": "BlackSky Gen3-5?"
   },
-  "gcat_updated": "2026-12-26 23:01:54 UTC",
-  "gcat_updated_pretty": "26 December 2026, 23:01:54 UTC",
-  "as_of": "2026-12-27",
-  "generated_at_pacific": "27 December 2026, 6:07 a.m. Pacific"
+  "gcat_updated": "2026-12-28 00:18:02 UTC",
+  "gcat_updated_pretty": "28 December 2026, 00:18:02 UTC",
+  "as_of": "2026-12-28",
+  "generated_at_pacific": "28 December 2026, 6:26 a.m. Pacific"
 }
