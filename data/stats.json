@@ -1,21 +1,21 @@
 {
   "coverage_start": "2025-01-04",
-  "coverage_end": "2026-12-27",
-  "n": 642,
+  "coverage_end": "2026-12-28",
+  "n": 643,
   "by_year": {
     "2025": 330,
-    "2026": 312
+    "2026": 313
   },
   "n_2025": 330,
-  "n_2026": 312,
+  "n_2026": 313,
   "outcomes": {
-    "Success": 619,
+    "Success": 620,
     "Failure": 19,
     "Partial failure": 2,
     "Partial success": 1,
     "Success (near-orbital)": 1
   },
-  "full_success": 620,
+  "full_success": 621,
   "partial": 3,
   "failures": 19,
   "full_success_rate": 96.6,
@@ -93,6 +93,10 @@
       3
     ],
     [
+      "Avio",
+      3
+    ],
+    [
       "Isar Aerospace",
       2
     ],
@@ -106,10 +110,6 @@
     ],
     [
       "Roscosmos / GK Launch Services",
-      2
-    ],
-    [
-      "Avio",
       2
     ],
     [
@@ -180,7 +180,7 @@
     ],
     [
       "France",
-      14
+      15
     ],
     [
       "India",
@@ -218,7 +218,7 @@
   "orbits": [
     [
       "LEO",
-      403
+      404
     ],
     [
       "SSO",
@@ -311,6 +311,10 @@
       6
     ],
     [
+      "Vega C",
+      6
+    ],
+    [
       "Zhuque-2E",
       6
     ],
@@ -324,10 +328,6 @@
     ],
     [
       "Angara-1.2",
-      5
-    ],
-    [
-      "Vega C",
       5
     ],
     [
@@ -599,11 +599,11 @@
     },
     {
       "month": "2026-12",
-      "total": 27,
+      "total": 28,
       "spacex": 9,
       "china": 12,
-      "other": 6,
-      "success": 27,
+      "other": 7,
+      "success": 28,
       "failure": 0,
       "partial": 0
     }
@@ -621,19 +621,19 @@
     "mission": "Thuraya 4-NGS"
   },
   "last": {
-    "date_utc": "2026-12-27",
-    "time_utc": "13:56:35",
-    "vehicle": "Electron",
-    "provider": "Rocket Lab",
-    "country": "New Zealand",
-    "launch_site": "Mahia",
+    "date_utc": "2026-12-28",
+    "time_utc": "09:44:25",
+    "vehicle": "Vega C",
+    "provider": "Avio",
+    "country": "France",
+    "launch_site": "Kourou, French Guiana",
     "orbit_class": "LEO",
     "outcome": "Success",
-    "launch_tag": "2026-299",
-    "mission": "BlackSky Gen3-5?"
+    "launch_tag": "2026-300",
+    "mission": "IRIDE NIMBUS SAR 1-6"
   },
-  "gcat_updated": "2026-12-28 00:18:02 UTC",
-  "gcat_updated_pretty": "28 December 2026, 00:18:02 UTC",
-  "as_of": "2026-12-28",
-  "generated_at_pacific": "28 December 2026, 6:26 a.m. Pacific"
+  "gcat_updated": "2026-12-29 10:15:32 UTC",
+  "gcat_updated_pretty": "29 December 2026, 10:15:32 UTC",
+  "as_of": "2026-12-29",
+  "generated_at_pacific": "29 December 2026, 6:18 a.m. Pacific"
 }

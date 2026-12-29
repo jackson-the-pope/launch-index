@@ -5605,7 +5605,7 @@
   },
   {
     "date": "2026-06-11",
-    "time": "08:00",
+    "time": "08:14",
     "vehicle": "HASTE",
     "provider": "Rocket Lab",
     "country": "United States",
@@ -7702,5 +7702,17 @@
     "outcome": "Success",
     "mission": "BlackSky Gen3-5?",
     "tag": "2026-299"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "09:44:25",
+    "vehicle": "Vega C",
+    "provider": "Avio",
+    "country": "France",
+    "site": "Kourou, French Guiana",
+    "orbit": "LEO",
+    "outcome": "Success",
+    "mission": "IRIDE NIMBUS SAR 1-6",
+    "tag": "2026-300"
   }
 ]
